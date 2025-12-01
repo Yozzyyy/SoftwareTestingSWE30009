@@ -1,0 +1,32 @@
+Mutant_01: KILLED
+Mutant_02: KILLED
+Mutant_03: KILLED
+Mutant_04: KILLED
+Mutant_05: KILLED
+Mutant_06: KILLED
+Mutant_07: KILLED
+Mutant_08: KILLED
+Mutant_09: KILLED
+Mutant_10: KILLED
+Mutant_11: KILLED
+Mutant_12: KILLED
+Mutant_13: KILLED
+Mutant_14: KILLED
+Mutant_15: KILLED
+Mutant_16: KILLED
+Mutant_17: KILLED
+Mutant_18: KILLED
+Mutant_19: KILLED
+Mutant_20: KILLED
+Mutant_21: KILLED
+Mutant_22: KILLED
+Mutant_23: KILLED
+Mutant_24: KILLED
+Mutant_25: KILLED
+Mutant_26: KILLED
+Mutant_27: KILLED
+Mutant_28: KILLED
+Mutant_29: KILLED
+Mutant_30: KILLED
+
+Mutation Score: 100.00%
